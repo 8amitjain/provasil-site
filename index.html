@@ -50,6 +50,33 @@
     .animate-float {
       animation: float 4s ease-in-out infinite;
     }
+
+    /* Smooth scroll */
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* Card hover effect */
+    .card-hover {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Button hover effect */
+    .btn-hover {
+      transition: all 0.3s ease;
+    }
+
+    /* Accordion styling */
+    .accordion-item details {
+      transition: all 0.3s ease;
+    }
+    .accordion-item details[open] summary {
+      color: #13A4EC;
+    }
   </style>
 </head>
 <body class="bg-white antialiased">
@@ -249,6 +276,1131 @@
     </div>
   </section>
 
+  <!-- ========== "DOES THIS SOUND LIKE YOU?" SECTION ========== -->
+  <section id="sound-familiar" class="bg-white py-20 lg:py-24">
+    <div class="max-w-[1400px] mx-auto px-5 lg:px-9">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+
+        <!-- Left: Image -->
+        <div class="order-2 lg:order-1">
+          <img src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?w=600&h=500&fit=crop" alt="Person thinking" class="w-full rounded-xl shadow-lg" />
+        </div>
+
+        <!-- Right: Content -->
+        <div class="order-1 lg:order-2">
+          <!-- Badge -->
+          <div class="inline-flex items-center gap-2 bg-brand-teal/10 px-3 py-1 rounded-full mb-4">
+            <span style="color: #34B2B2" class="text-sm font-medium">Sound Familiar?</span>
+          </div>
+
+          <!-- Heading -->
+          <h2 class="text-4xl lg:text-5xl font-bold text-brand-navy mb-4 leading-tight">
+            Does This Sound Like You?
+          </h2>
+
+          <!-- Subtext -->
+          <p class="text-brand-text text-lg leading-relaxed mb-10">
+            70% of adults over 40 report at least one of these experiences. You're not alone — and the good news? Your brain can be supported at any stage.
+          </p>
+
+          <!-- Checklist -->
+          <ul class="space-y-4">
+            <li class="flex items-start gap-3">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" class="shrink-0 mt-1">
+                <circle cx="12" cy="12" r="10" fill="#FCD34D" />
+                <path d="M8 12l2 2 4-4" stroke="#78350F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span class="text-brand-text text-lg font-medium">Forgetting names moments after being introduced</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" class="shrink-0 mt-1">
+                <circle cx="12" cy="12" r="10" fill="#FCD34D" />
+                <path d="M8 12l2 2 4-4" stroke="#78350F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span class="text-brand-text text-lg font-medium">Walking into a room and forgetting why</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" class="shrink-0 mt-1">
+                <circle cx="12" cy="12" r="10" fill="#FCD34D" />
+                <path d="M8 12l2 2 4-4" stroke="#78350F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span class="text-brand-text text-lg font-medium">Losing your train of thought mid-conversation</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" class="shrink-0 mt-1">
+                <circle cx="12" cy="12" r="10" fill="#FCD34D" />
+                <path d="M8 12l2 2 4-4" stroke="#78350F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span class="text-brand-text text-lg font-medium">Struggling to recall words that are 'on the tip of your tongue'</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" class="shrink-0 mt-1">
+                <circle cx="12" cy="12" r="10" fill="#FCD34D" />
+                <path d="M8 12l2 2 4-4" stroke="#78350F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span class="text-brand-text text-lg font-medium">Feeling mentally foggy or less sharp than before</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== "MEET PROVASIL" SECTION ========== -->
+  <section id="meet-provasil" class="bg-gray-50 py-20 lg:py-24">
+    <div class="max-w-[1400px] mx-auto px-5 lg:px-9">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+
+        <!-- Left: Content -->
+        <div>
+          <!-- Badge -->
+          <div class="inline-flex items-center gap-2 bg-brand-blue/10 px-3 py-1 rounded-full mb-4">
+            <span class="text-brand-blue text-sm font-medium">Cognitive Support Formula</span>
+          </div>
+
+          <!-- Heading -->
+          <h2 class="text-4xl lg:text-5xl font-bold text-brand-navy mb-6 leading-tight">
+            Meet Provasil
+          </h2>
+
+          <!-- Main text -->
+          <p class="text-brand-text text-lg leading-relaxed mb-6">
+            Provasil is a premium cognitive support supplement designed to help you think clearer, remember better, and stay mentally sharp. Our doctor-formulated blend combines clinically studied ingredients that work together to support your brain's natural function.
+          </p>
+
+          <!-- Secondary text -->
+          <p class="text-brand-text text-lg leading-relaxed mb-8">
+            Unlike stimulants that give you a temporary jolt, Provasil provides gentle, sustained support for long-term cognitive health — without jitters, crashes, or dependency.
+          </p>
+
+          <!-- Feature Pills -->
+          <div class="flex flex-wrap gap-3 mb-10">
+            <div class="inline-flex items-center gap-2 bg-brand-blue/5 border border-brand-blue/20 px-4 py-2 rounded-full">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                <circle cx="9" cy="9" r="8" stroke="#123F8C" stroke-width="1.5"/>
+                <path d="M6 9l2 2 4-4" stroke="#123F8C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span class="text-brand-blue text-sm font-medium">Doctor Formulated</span>
+            </div>
+            <div class="inline-flex items-center gap-2 bg-brand-blue/5 border border-brand-blue/20 px-4 py-2 rounded-full">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                <circle cx="9" cy="9" r="8" stroke="#123F8C" stroke-width="1.5"/>
+                <path d="M6 9l2 2 4-4" stroke="#123F8C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span class="text-brand-blue text-sm font-medium">Natural Ingredients</span>
+            </div>
+            <div class="inline-flex items-center gap-2 bg-brand-blue/5 border border-brand-blue/20 px-4 py-2 rounded-full">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                <circle cx="9" cy="9" r="8" stroke="#123F8C" stroke-width="1.5"/>
+                <path d="M6 9l2 2 4-4" stroke="#123F8C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span class="text-brand-blue text-sm font-medium">Once Daily</span>
+            </div>
+            <div class="inline-flex items-center gap-2 bg-brand-blue/5 border border-brand-blue/20 px-4 py-2 rounded-full">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                <circle cx="9" cy="9" r="8" stroke="#123F8C" stroke-width="1.5"/>
+                <path d="M6 9l2 2 4-4" stroke="#123F8C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span class="text-brand-blue text-sm font-medium">60-Day Guarantee</span>
+            </div>
+          </div>
+
+          <!-- CTA Buttons -->
+          <div class="flex flex-wrap gap-4">
+            <a href="#buy" class="bg-brand-cta text-white font-bold text-lg px-8 py-3 rounded-xl hover:bg-[#0f93d8] transition-colors">
+              Try Provasil Today →
+            </a>
+            <a href="#ingredients" class="border-2 border-brand-blue text-brand-blue font-bold text-lg px-8 py-3 rounded-xl hover:bg-brand-blue/5 transition-colors">
+              View Ingredients
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Image -->
+        <div>
+          <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=500&h=400&fit=crop" alt="Provasil supplement" class="w-full rounded-xl shadow-lg" />
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== BENEFITS SECTION ========== -->
+  <section id="benefits" class="bg-white py-20 lg:py-24">
+    <div class="max-w-[1400px] mx-auto px-5 lg:px-9">
+      <!-- Section Header -->
+      <div class="text-center mb-16">
+        <!-- Badge -->
+        <div class="inline-flex items-center gap-2 bg-green-100 px-3 py-1 rounded-full mb-4">
+          <span class="text-green-700 text-sm font-medium">Proven Results</span>
+        </div>
+
+        <h2 class="text-4xl lg:text-5xl font-bold text-brand-navy mb-4 leading-tight">
+          What Provasil Can Do For You
+        </h2>
+
+        <p class="text-brand-text text-lg max-w-2xl mx-auto">
+          Thousands of adults have experienced real improvements in memory, focus, and mental clarity.†
+        </p>
+      </div>
+
+      <!-- Benefits Grid -->
+      <div class="grid md:grid-cols-2 gap-8 mb-8">
+
+        <!-- Benefit Card 1 -->
+        <div class="bg-white border border-gray-200 rounded-xl p-8 card-hover shadow-sm hover:shadow-lg">
+          <div class="mb-4">
+            <span class="text-4xl font-bold text-brand-cta">95%</span>
+            <p class="text-brand-text text-sm mt-1">reported improved recall†</p>
+          </div>
+          <h3 class="text-2xl font-bold text-brand-navy mb-3">Sharper Memory</h3>
+          <p class="text-brand-text text-base leading-relaxed">
+            Remember names, dates, and details with greater ease and confidence.
+          </p>
+        </div>
+
+        <!-- Benefit Card 2 -->
+        <div class="bg-white border border-gray-200 rounded-xl p-8 card-hover shadow-sm hover:shadow-lg">
+          <div class="mb-4">
+            <span class="text-4xl font-bold text-brand-cta">93%</span>
+            <p class="text-brand-text text-sm mt-1">felt more mentally alert†</p>
+          </div>
+          <h3 class="text-2xl font-bold text-brand-navy mb-3">Mental Energy</h3>
+          <p class="text-brand-text text-base leading-relaxed">
+            Stay alert and focused throughout your day without stimulants or jitters.
+          </p>
+        </div>
+
+        <!-- Benefit Card 3 -->
+        <div class="bg-white border border-gray-200 rounded-xl p-8 card-hover shadow-sm hover:shadow-lg">
+          <div class="mb-4">
+            <span class="text-4xl font-bold text-brand-cta">98%</span>
+            <p class="text-brand-text text-sm mt-1">experienced less brain fog†</p>
+          </div>
+          <h3 class="text-2xl font-bold text-brand-navy mb-3">Clearer Focus</h3>
+          <p class="text-brand-text text-base leading-relaxed">
+            Cut through brain fog and concentrate on what matters most to you.
+          </p>
+        </div>
+
+        <!-- Benefit Card 4 -->
+        <div class="bg-white border border-gray-200 rounded-xl p-8 card-hover shadow-sm hover:shadow-lg">
+          <div class="mb-4">
+            <span class="text-4xl font-bold text-brand-cta">91%</span>
+            <p class="text-brand-text text-sm mt-1">felt more confident†</p>
+          </div>
+          <h3 class="text-2xl font-bold text-brand-navy mb-3">Confidence</h3>
+          <p class="text-brand-text text-base leading-relaxed">
+            Feel like yourself again in conversations and everyday activities.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Disclaimer -->
+      <p class="text-center text-brand-text text-sm">
+        † Based on customer satisfaction survey. Individual results may vary.
+      </p>
+    </div>
+  </section>
+
+  <!-- ========== INGREDIENTS SECTION ========== -->
+  <section id="ingredients" class="bg-gray-50 py-20 lg:py-24">
+    <div class="max-w-[1400px] mx-auto px-5 lg:px-9">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-16">
+
+        <!-- Left Column -->
+        <div>
+          <h2 class="text-4xl lg:text-5xl font-bold text-brand-navy mb-6 leading-tight">
+            No Proprietary Blends.<br/>Every Dose Disclosed.
+          </h2>
+
+          <p class="text-brand-text text-lg leading-relaxed mb-8">
+            We believe in complete transparency. That's why you'll find every ingredient and exact dosage clearly labeled. No hidden blends. No mystery compounds. Just science-backed ingredients at clinically studied doses.
+          </p>
+
+          <div class="bg-white rounded-xl p-8 border border-gray-200">
+            <p class="text-brand-text text-sm font-medium mb-3">Supplement Facts Label</p>
+            <img src="https://images.unsplash.com/photo-1585110396000-c9ffd4d4b3f0?w=400&h=300&fit=crop" alt="Label" class="w-full rounded-lg" />
+          </div>
+        </div>
+
+        <!-- Right Column -->
+        <div>
+          <h3 class="text-2xl font-bold text-brand-navy mb-8">What's Inside Each Tablet</h3>
+
+          <!-- Legend -->
+          <div class="flex flex-wrap gap-4 mb-8">
+            <div class="flex items-center gap-2">
+              <span class="inline-block w-3 h-3 rounded-full" style="background-color: #10b981;"></span>
+              <span class="text-brand-text text-sm font-medium">Clinically Proven</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="inline-block w-3 h-3 rounded-full" style="background-color: #3b82f6;"></span>
+              <span class="text-brand-text text-sm font-medium">Research Backed</span>
+            </div>
+          </div>
+
+          <!-- Ingredient Cards -->
+          <div class="space-y-4">
+
+            <!-- Ingredient 1 -->
+            <div class="bg-white rounded-lg p-5 border border-gray-200">
+              <div class="flex items-start justify-between mb-2">
+                <div>
+                  <h4 class="font-bold text-brand-navy">Phosphatidylserine</h4>
+                  <p class="text-brand-text text-sm">50mg</p>
+                </div>
+                <span class="inline-block w-2.5 h-2.5 rounded-full" style="background-color: #10b981;"></span>
+              </div>
+              <p class="text-brand-text text-sm leading-relaxed">Supports healthy brain cell membranes and cognitive function.</p>
+            </div>
+
+            <!-- Ingredient 2 -->
+            <div class="bg-white rounded-lg p-5 border border-gray-200">
+              <div class="flex items-start justify-between mb-2">
+                <div>
+                  <h4 class="font-bold text-brand-navy">Bacopa Herb Extract</h4>
+                  <p class="text-brand-text text-sm">100mg</p>
+                </div>
+                <span class="inline-block w-2.5 h-2.5 rounded-full" style="background-color: #3b82f6;"></span>
+              </div>
+              <p class="text-brand-text text-sm leading-relaxed">Traditional adaptogen that supports memory retention and mental clarity.</p>
+            </div>
+
+            <!-- Ingredient 3 -->
+            <div class="bg-white rounded-lg p-5 border border-gray-200">
+              <div class="flex items-start justify-between mb-2">
+                <div>
+                  <h4 class="font-bold text-brand-navy">Ginkgo Leaf Extract</h4>
+                  <p class="text-brand-text text-sm">60mg</p>
+                </div>
+                <span class="inline-block w-2.5 h-2.5 rounded-full" style="background-color: #3b82f6;"></span>
+              </div>
+              <p class="text-brand-text text-sm leading-relaxed">Supports healthy blood flow to the brain for improved oxygenation.</p>
+            </div>
+
+            <!-- Ingredient 4 -->
+            <div class="bg-white rounded-lg p-5 border border-gray-200">
+              <div class="flex items-start justify-between mb-2">
+                <div>
+                  <h4 class="font-bold text-brand-navy">Panax Ginseng Root</h4>
+                  <p class="text-brand-text text-sm">30mg</p>
+                </div>
+                <span class="inline-block w-2.5 h-2.5 rounded-full" style="background-color: #3b82f6;"></span>
+              </div>
+              <p class="text-brand-text text-sm leading-relaxed">Traditional adaptogen that supports mental performance and focus.</p>
+            </div>
+
+            <!-- Ingredient 5 -->
+            <div class="bg-white rounded-lg p-5 border border-gray-200">
+              <div class="flex items-start justify-between mb-2">
+                <div>
+                  <h4 class="font-bold text-brand-navy">N-Acetyl-L-Carnitine</h4>
+                  <p class="text-brand-text text-sm">100mg</p>
+                </div>
+                <span class="inline-block w-2.5 h-2.5 rounded-full" style="background-color: #3b82f6;"></span>
+              </div>
+              <p class="text-brand-text text-sm leading-relaxed">Amino acid that supports cellular energy and brain metabolism.</p>
+            </div>
+
+            <!-- Ingredient 6 -->
+            <div class="bg-white rounded-lg p-5 border border-gray-200">
+              <div class="flex items-start justify-between mb-2">
+                <div>
+                  <h4 class="font-bold text-brand-navy">Choline Bitartrate</h4>
+                  <p class="text-brand-text text-sm">150mg</p>
+                </div>
+                <span class="inline-block w-2.5 h-2.5 rounded-full" style="background-color: #10b981;"></span>
+              </div>
+              <p class="text-brand-text text-sm leading-relaxed">Essential nutrient that supports acetylcholine production for memory.</p>
+            </div>
+
+          </div>
+
+          <a href="#" class="text-brand-cta font-bold text-base mt-6 hover:text-[#0f93d8] transition-colors inline-flex items-center gap-1">
+            View Complete Ingredient Label →
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TRUST BADGES BAR ========== -->
+  <section class="bg-gray-100 py-12 lg:py-16">
+    <div class="max-w-[1400px] mx-auto px-5 lg:px-9">
+      <p class="text-center text-brand-text text-base font-medium mb-8">
+        Ingredients Supported by Published Clinical Studies
+      </p>
+
+      <div class="flex flex-wrap justify-center items-center gap-8 lg:gap-12">
+        <div class="text-center">
+          <div class="bg-white rounded-lg p-4 inline-block mb-2">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+              <rect width="48" height="48" rx="8" fill="#F3F4F6"/>
+              <path d="M12 24h24M24 12v24" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <p class="text-brand-text text-xs font-medium">Nature Journal</p>
+        </div>
+
+        <div class="text-center">
+          <div class="bg-white rounded-lg p-4 inline-block mb-2">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+              <rect width="48" height="48" rx="8" fill="#F3F4F6"/>
+              <path d="M12 24h24M24 12v24" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <p class="text-brand-text text-xs font-medium">Medical Review</p>
+        </div>
+
+        <div class="text-center">
+          <div class="bg-white rounded-lg p-4 inline-block mb-2">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+              <rect width="48" height="48" rx="8" fill="#F3F4F6"/>
+              <path d="M12 24h24M24 12v24" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <p class="text-brand-text text-xs font-medium">Neuroscience Today</p>
+        </div>
+
+        <div class="text-center">
+          <div class="bg-white rounded-lg p-4 inline-block mb-2">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+              <rect width="48" height="48" rx="8" fill="#F3F4F6"/>
+              <path d="M12 24h24M24 12v24" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <p class="text-brand-text text-xs font-medium">Cognitive Research</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS SECTION ========== -->
+  <section id="testimonials" class="bg-white py-20 lg:py-24">
+    <div class="max-w-[1400px] mx-auto px-5 lg:px-9">
+      <!-- Section Header -->
+      <div class="text-center mb-16">
+        <!-- Badge -->
+        <div class="inline-flex items-center gap-2 bg-purple-100 px-3 py-1 rounded-full mb-4">
+          <span class="text-purple-700 text-sm font-medium">Customer Stories</span>
+        </div>
+
+        <h2 class="text-4xl lg:text-5xl font-bold text-brand-navy mb-4 leading-tight">
+          Sharper Minds Speak Up
+        </h2>
+
+        <p class="text-brand-text text-lg max-w-2xl mx-auto">
+          Join thousands of satisfied customers experiencing improved mental clarity, focus, and confidence.
+        </p>
+      </div>
+
+      <!-- Video Testimonials -->
+      <div class="grid md:grid-cols-3 lg:grid-cols-6 gap-6 mb-16">
+
+        <!-- Video 1 -->
+        <div class="text-center">
+          <div class="relative inline-block mb-4">
+            <div class="w-24 h-24 rounded-full bg-gradient-to-br from-brand-blue to-brand-cta flex items-center justify-center text-white font-bold text-2xl">
+              LT
+            </div>
+            <button class="absolute inset-0 flex items-center justify-center">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="white" opacity="0.8">
+                <path d="M8 4v24l18-12L8 4z"/>
+              </svg>
+            </button>
+          </div>
+          <p class="text-brand-navy font-medium text-sm">Linda T.</p>
+        </div>
+
+        <!-- Video 2 -->
+        <div class="text-center">
+          <div class="relative inline-block mb-4">
+            <div class="w-24 h-24 rounded-full bg-gradient-to-br from-brand-mid to-brand-light flex items-center justify-center text-white font-bold text-2xl">
+              JR
+            </div>
+            <button class="absolute inset-0 flex items-center justify-center">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="white" opacity="0.8">
+                <path d="M8 4v24l18-12L8 4z"/>
+              </svg>
+            </button>
+          </div>
+          <p class="text-brand-navy font-medium text-sm">James R.</p>
+        </div>
+
+        <!-- Video 3 -->
+        <div class="text-center">
+          <div class="relative inline-block mb-4">
+            <div class="w-24 h-24 rounded-full bg-gradient-to-br from-brand-teal to-brand-cta flex items-center justify-center text-white font-bold text-2xl">
+              PM
+            </div>
+            <button class="absolute inset-0 flex items-center justify-center">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="white" opacity="0.8">
+                <path d="M8 4v24l18-12L8 4z"/>
+              </svg>
+            </button>
+          </div>
+          <p class="text-brand-navy font-medium text-sm">Patricia M.</p>
+        </div>
+
+        <!-- Video 4 -->
+        <div class="text-center">
+          <div class="relative inline-block mb-4">
+            <div class="w-24 h-24 rounded-full bg-gradient-to-br from-brand-blue to-brand-mid flex items-center justify-center text-white font-bold text-2xl">
+              DW
+            </div>
+            <button class="absolute inset-0 flex items-center justify-center">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="white" opacity="0.8">
+                <path d="M8 4v24l18-12L8 4z"/>
+              </svg>
+            </button>
+          </div>
+          <p class="text-brand-navy font-medium text-sm">David W.</p>
+        </div>
+
+        <!-- Video 5 -->
+        <div class="text-center">
+          <div class="relative inline-block mb-4">
+            <div class="w-24 h-24 rounded-full bg-gradient-to-br from-brand-cta to-brand-light flex items-center justify-center text-white font-bold text-2xl">
+              SB
+            </div>
+            <button class="absolute inset-0 flex items-center justify-center">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="white" opacity="0.8">
+                <path d="M8 4v24l18-12L8 4z"/>
+              </svg>
+            </button>
+          </div>
+          <p class="text-brand-navy font-medium text-sm">Susan B.</p>
+        </div>
+
+        <!-- Video 6 -->
+        <div class="text-center">
+          <div class="relative inline-block mb-4">
+            <div class="w-24 h-24 rounded-full bg-gradient-to-br from-brand-mid to-brand-teal flex items-center justify-center text-white font-bold text-2xl">
+              MC
+            </div>
+            <button class="absolute inset-0 flex items-center justify-center">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="white" opacity="0.8">
+                <path d="M8 4v24l18-12L8 4z"/>
+              </svg>
+            </button>
+          </div>
+          <p class="text-brand-navy font-medium text-sm">Michael C.</p>
+        </div>
+
+      </div>
+
+      <!-- Text Testimonials -->
+      <div class="grid md:grid-cols-3 gap-8">
+
+        <!-- Testimonial 1 -->
+        <div class="bg-gray-50 rounded-xl p-8 border border-gray-200">
+          <div class="flex gap-1 mb-4">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="#FBBF24"><path d="M8 1l2.5 5 5.5.8-4 3.9.9 5.5L8 12.5l-4.9 2.7.9-5.5-4-3.9 5.5-.8L8 1z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="#FBBF24"><path d="M8 1l2.5 5 5.5.8-4 3.9.9 5.5L8 12.5l-4.9 2.7.9-5.5-4-3.9 5.5-.8L8 1z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="#FBBF24"><path d="M8 1l2.5 5 5.5.8-4 3.9.9 5.5L8 12.5l-4.9 2.7.9-5.5-4-3.9 5.5-.8L8 1z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="#FBBF24"><path d="M8 1l2.5 5 5.5.8-4 3.9.9 5.5L8 12.5l-4.9 2.7.9-5.5-4-3.9 5.5-.8L8 1z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="#FBBF24"><path d="M8 1l2.5 5 5.5.8-4 3.9.9 5.5L8 12.5l-4.9 2.7.9-5.5-4-3.9 5.5-.8L8 1z"/></svg>
+          </div>
+          <p class="text-brand-text text-base leading-relaxed mb-4">
+            "Within 3 weeks, I stopped forgetting why I walked into rooms. My husband noticed before I did!"
+          </p>
+          <p class="text-brand-navy font-bold text-sm">Margaret S., Age 67</p>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="bg-gray-50 rounded-xl p-8 border border-gray-200">
+          <div class="flex gap-1 mb-4">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="#FBBF24"><path d="M8 1l2.5 5 5.5.8-4 3.9.9 5.5L8 12.5l-4.9 2.7.9-5.5-4-3.9 5.5-.8L8 1z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="#FBBF24"><path d="M8 1l2.5 5 5.5.8-4 3.9.9 5.5L8 12.5l-4.9 2.7.9-5.5-4-3.9 5.5-.8L8 1z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="#FBBF24"><path d="M8 1l2.5 5 5.5.8-4 3.9.9 5.5L8 12.5l-4.9 2.7.9-5.5-4-3.9 5.5-.8L8 1z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="#FBBF24"><path d="M8 1l2.5 5 5.5.8-4 3.9.9 5.5L8 12.5l-4.9 2.7.9-5.5-4-3.9 5.5-.8L8 1z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="#FBBF24"><path d="M8 1l2.5 5 5.5.8-4 3.9.9 5.5L8 12.5l-4.9 2.7.9-5.5-4-3.9 5.5-.8L8 1z"/></svg>
+          </div>
+          <p class="text-brand-text text-base leading-relaxed mb-4">
+            "I was skeptical, but Provasil delivered. I feel 10 years younger mentally. Worth every penny."
+          </p>
+          <p class="text-brand-navy font-bold text-sm">Robert K., Age 72</p>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="bg-gray-50 rounded-xl p-8 border border-gray-200">
+          <div class="flex gap-1 mb-4">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="#FBBF24"><path d="M8 1l2.5 5 5.5.8-4 3.9.9 5.5L8 12.5l-4.9 2.7.9-5.5-4-3.9 5.5-.8L8 1z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="#FBBF24"><path d="M8 1l2.5 5 5.5.8-4 3.9.9 5.5L8 12.5l-4.9 2.7.9-5.5-4-3.9 5.5-.8L8 1z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="#FBBF24"><path d="M8 1l2.5 5 5.5.8-4 3.9.9 5.5L8 12.5l-4.9 2.7.9-5.5-4-3.9 5.5-.8L8 1z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="#FBBF24"><path d="M8 1l2.5 5 5.5.8-4 3.9.9 5.5L8 12.5l-4.9 2.7.9-5.5-4-3.9 5.5-.8L8 1z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="#FBBF24"><path d="M8 1l2.5 5 5.5.8-4 3.9.9 5.5L8 12.5l-4.9 2.7.9-5.5-4-3.9 5.5-.8L8 1z"/></svg>
+          </div>
+          <p class="text-brand-text text-base leading-relaxed mb-4">
+            "Finally, something that works without making me jittery. My focus at work has improved dramatically."
+          </p>
+          <p class="text-brand-navy font-bold text-sm">Carol M., Age 58</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== WHAT TO EXPECT SECTION ========== -->
+  <section id="what-to-expect" class="bg-blue-50 py-20 lg:py-24">
+    <div class="max-w-[1400px] mx-auto px-5 lg:px-9">
+      <!-- Section Header -->
+      <div class="text-center mb-16">
+        <!-- Badge -->
+        <div class="inline-flex items-center gap-2 bg-brand-blue/10 px-3 py-1 rounded-full mb-4">
+          <span class="text-brand-blue text-sm font-medium">Your Journey</span>
+        </div>
+
+        <h2 class="text-4xl lg:text-5xl font-bold text-brand-navy mb-4 leading-tight">
+          What to Expect
+        </h2>
+
+        <p class="text-brand-text text-lg max-w-2xl mx-auto">
+          Provasil works with your body's natural processes. Most people notice benefits within 2-3 weeks as the ingredients build up in your system.
+        </p>
+      </div>
+
+      <!-- Timeline -->
+      <div class="grid md:grid-cols-3 gap-8 relative">
+
+        <!-- Timeline connector line (hidden on mobile) -->
+        <div class="hidden md:block absolute top-1/4 left-0 right-0 h-1 bg-gradient-to-r from-brand-blue via-brand-mid to-brand-cta -translate-y-1/2"></div>
+
+        <!-- Timeline Step 1 -->
+        <div class="relative">
+          <div class="flex justify-center mb-8">
+            <div class="w-16 h-16 rounded-full bg-gradient-to-br from-brand-blue to-brand-mid flex items-center justify-center text-white font-bold text-2xl border-4 border-blue-50">
+              1
+            </div>
+          </div>
+          <div class="text-center">
+            <h3 class="text-2xl font-bold text-brand-navy mb-2">Week 1-2</h3>
+            <p class="text-brand-text font-semibold text-lg mb-3">Initial Clarity</p>
+            <p class="text-brand-text leading-relaxed">
+              Many users notice reduced mental fog and slightly improved focus as the ingredients begin to take effect.
+            </p>
+          </div>
+        </div>
+
+        <!-- Timeline Step 2 -->
+        <div class="relative">
+          <div class="flex justify-center mb-8">
+            <div class="w-16 h-16 rounded-full bg-gradient-to-br from-brand-mid to-brand-light flex items-center justify-center text-white font-bold text-2xl border-4 border-blue-50">
+              2
+            </div>
+          </div>
+          <div class="text-center">
+            <h3 class="text-2xl font-bold text-brand-navy mb-2">Week 3-4</h3>
+            <p class="text-brand-text font-semibold text-lg mb-3">Building Momentum</p>
+            <p class="text-brand-text leading-relaxed">
+              Memory recall becomes noticeably sharper. You'll find yourself remembering more details and staying focused longer.
+            </p>
+          </div>
+        </div>
+
+        <!-- Timeline Step 3 -->
+        <div class="relative">
+          <div class="flex justify-center mb-8">
+            <div class="w-16 h-16 rounded-full bg-gradient-to-br from-brand-light to-brand-cta flex items-center justify-center text-white font-bold text-2xl border-4 border-blue-50">
+              3
+            </div>
+          </div>
+          <div class="text-center">
+            <h3 class="text-2xl font-bold text-brand-navy mb-2">Month 2-3</h3>
+            <p class="text-brand-text font-semibold text-lg mb-3">Full Benefits</p>
+            <p class="text-brand-text leading-relaxed">
+              Experience the complete cognitive support. Peak mental clarity, sustained focus, and improved confidence.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Note -->
+      <p class="text-center text-brand-text text-base mt-12">
+        Individual results vary. For best results, take Provasil consistently as directed.
+      </p>
+    </div>
+  </section>
+
+  <!-- ========== PRICING SECTION ========== -->
+  <section id="buy" class="bg-white py-20 lg:py-24">
+    <div class="max-w-[1400px] mx-auto px-5 lg:px-9">
+      <!-- Section Header -->
+      <div class="text-center mb-16">
+        <!-- Badge -->
+        <div class="inline-flex items-center gap-2 bg-red-100 px-3 py-1 rounded-full mb-4">
+          <span class="text-red-700 text-sm font-medium">🔥 Limited Time Offer</span>
+        </div>
+
+        <h2 class="text-4xl lg:text-5xl font-bold text-brand-navy mb-4 leading-tight">
+          Start Your Clarity Today
+        </h2>
+
+        <div class="flex flex-wrap justify-center gap-6 text-brand-text text-base">
+          <div class="flex items-center gap-2">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <circle cx="10" cy="10" r="9" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M7 10l2 2 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            60-day Money Back Guarantee
+          </div>
+          <div class="flex items-center gap-2">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <circle cx="10" cy="10" r="9" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M7 10l2 2 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            Free shipping on orders over $60
+          </div>
+        </div>
+      </div>
+
+      <!-- Quantity Selection -->
+      <div class="max-w-3xl mx-auto mb-12">
+        <div class="grid md:grid-cols-3 gap-4 mb-8">
+
+          <!-- 1 Bottle -->
+          <label class="relative cursor-pointer">
+            <input type="radio" name="quantity" value="1" class="hidden quantity-option" checked />
+            <div class="border-2 border-gray-300 rounded-xl p-6 text-center transition-all hover:border-brand-blue has-[:checked]:border-brand-blue has-[:checked]:bg-brand-blue/5">
+              <p class="text-gray-400 text-sm font-medium mb-2">OPTION 1</p>
+              <p class="text-2xl font-bold text-brand-navy mb-2">1 Bottle</p>
+              <p class="text-brand-text text-sm">One month supply</p>
+            </div>
+          </label>
+
+          <!-- 3 Bottles -->
+          <label class="relative cursor-pointer">
+            <input type="radio" name="quantity" value="3" class="hidden quantity-option" />
+            <div class="border-2 border-gray-300 rounded-xl p-6 text-center transition-all hover:border-brand-blue has-[:checked]:border-brand-blue has-[:checked]:bg-brand-blue/5 relative">
+              <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-yellow-400 text-yellow-900 text-xs font-bold px-3 py-1 rounded-full">
+                BEST SELLER
+              </div>
+              <p class="text-gray-400 text-sm font-medium mb-2">OPTION 2</p>
+              <p class="text-2xl font-bold text-brand-navy mb-2">3 Bottles</p>
+              <p class="text-brand-text text-sm">Three month supply</p>
+            </div>
+          </label>
+
+          <!-- 6 Bottles -->
+          <label class="relative cursor-pointer">
+            <input type="radio" name="quantity" value="6" class="hidden quantity-option" />
+            <div class="border-2 border-gray-300 rounded-xl p-6 text-center transition-all hover:border-brand-blue has-[:checked]:border-brand-blue has-[:checked]:bg-brand-blue/5 relative">
+              <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-green-400 text-green-900 text-xs font-bold px-3 py-1 rounded-full">
+                BEST VALUE
+              </div>
+              <p class="text-gray-400 text-sm font-medium mb-2">OPTION 3</p>
+              <p class="text-2xl font-bold text-brand-navy mb-2">6 Bottles</p>
+              <p class="text-brand-text text-sm">Six month supply</p>
+            </div>
+          </label>
+
+        </div>
+
+        <!-- Purchase Type Toggle -->
+        <div class="bg-gray-50 rounded-xl p-6 mb-8">
+          <p class="text-brand-navy font-semibold text-base mb-4">Choose your purchase type:</p>
+          <div class="flex items-center gap-4">
+            <label class="flex items-center cursor-pointer">
+              <input type="radio" name="purchase-type" value="subscribe" class="hidden purchase-type-option" checked />
+              <div class="w-5 h-5 border-2 border-brand-blue rounded-full flex items-center justify-center mr-3 transition-all has-[:checked]:bg-brand-blue">
+                <div class="w-2 h-2 bg-white rounded-full opacity-0 has-[:checked]:opacity-100"></div>
+              </div>
+              <span class="text-brand-navy font-medium">Subscribe &amp; Save 15%</span>
+            </label>
+            <label class="flex items-center cursor-pointer">
+              <input type="radio" name="purchase-type" value="onetime" class="hidden purchase-type-option" />
+              <div class="w-5 h-5 border-2 border-gray-300 rounded-full flex items-center justify-center mr-3 transition-all has-[:checked]:border-brand-blue has-[:checked]:bg-brand-blue">
+                <div class="w-2 h-2 bg-white rounded-full opacity-0 has-[:checked]:opacity-100"></div>
+              </div>
+              <span class="text-brand-text font-medium">One-time purchase</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Pricing Display -->
+        <div class="bg-brand-blue/5 rounded-xl p-8 text-center mb-8">
+          <p class="text-brand-text text-sm mb-2">Price per bottle:</p>
+          <div id="price-display" class="text-4xl font-bold text-brand-blue mb-2">
+            $31.15
+          </div>
+          <p class="text-brand-text text-sm">
+            Subscribe &amp; Save 15%
+          </p>
+        </div>
+
+        <!-- CTA Button -->
+        <button onclick="addToCart()" class="w-full bg-brand-cta text-white font-bold text-lg py-4 rounded-xl hover:bg-[#0f93d8] transition-colors shadow-lg hover:shadow-xl">
+          ADD TO CART
+        </button>
+      </div>
+
+      <!-- Trust Badges -->
+      <div class="max-w-3xl mx-auto mb-12">
+        <div class="grid md:grid-cols-3 gap-4 text-center">
+          <div class="flex flex-col items-center gap-2">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <path d="M16 2C8.27 2 2 8.27 2 16s6.27 14 14 14 14-6.27 14-14S23.73 2 16 2z" fill="#E5E7EB"/>
+              <path d="M13 19l-3-3 1.41-1.41L13 16.17l6.59-6.59L21 11l-8 8z" fill="#10B981"/>
+            </svg>
+            <p class="text-brand-navy font-semibold text-sm">Ships within 24 Hours</p>
+          </div>
+          <div class="flex flex-col items-center gap-2">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <path d="M16 2C8.27 2 2 8.27 2 16s6.27 14 14 14 14-6.27 14-14S23.73 2 16 2z" fill="#E5E7EB"/>
+              <path d="M13 19l-3-3 1.41-1.41L13 16.17l6.59-6.59L21 11l-8 8z" fill="#10B981"/>
+            </svg>
+            <p class="text-brand-navy font-semibold text-sm">60-day Money Back</p>
+          </div>
+          <div class="flex flex-col items-center gap-2">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <path d="M16 2C8.27 2 2 8.27 2 16s6.27 14 14 14 14-6.27 14-14S23.73 2 16 2z" fill="#E5E7EB"/>
+              <path d="M13 19l-3-3 1.41-1.41L13 16.17l6.59-6.59L21 11l-8 8z" fill="#10B981"/>
+            </svg>
+            <p class="text-brand-navy font-semibold text-sm">Guaranteed</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Results Stats -->
+      <div class="max-w-3xl mx-auto bg-blue-50 rounded-xl p-8 mb-12">
+        <p class="text-brand-navy font-bold text-center mb-6">Real Results in Just 4 Weeks</p>
+        <div class="grid md:grid-cols-3 gap-6 text-center">
+          <div>
+            <p class="text-3xl font-bold text-brand-blue mb-1">92%</p>
+            <p class="text-brand-text text-sm">reported improved mental clarity</p>
+          </div>
+          <div>
+            <p class="text-3xl font-bold text-brand-blue mb-1">88%</p>
+            <p class="text-brand-text text-sm">noticed better memory recall</p>
+          </div>
+          <div>
+            <p class="text-3xl font-bold text-brand-blue mb-1">85%</p>
+            <p class="text-brand-text text-sm">experienced sharper focus throughout the day</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Expandable Info Sections -->
+      <div class="max-w-3xl mx-auto space-y-4">
+        <details class="group border border-gray-200 rounded-lg p-6 cursor-pointer">
+          <summary class="flex justify-between items-center text-lg font-bold text-brand-navy hover:text-brand-blue transition-colors">
+            What are the key benefits?
+            <span class="text-2xl transition-transform group-open:rotate-180">+</span>
+          </summary>
+          <p class="text-brand-text mt-4 leading-relaxed">
+            Provasil supports sharper memory, enhanced focus, reduced brain fog, and improved mental energy. Most users report noticing benefits within 2-3 weeks of consistent use.
+          </p>
+        </details>
+
+        <details class="group border border-gray-200 rounded-lg p-6 cursor-pointer">
+          <summary class="flex justify-between items-center text-lg font-bold text-brand-navy hover:text-brand-blue transition-colors">
+            Is Provasil all-natural?
+            <span class="text-2xl transition-transform group-open:rotate-180">+</span>
+          </summary>
+          <p class="text-brand-text mt-4 leading-relaxed">
+            Yes, Provasil is formulated with all-natural, clinically studied ingredients including Bacopa, Ginkgo, and Panax Ginseng. No artificial additives, GMOs, or stimulants.
+          </p>
+        </details>
+
+        <details class="group border border-gray-200 rounded-lg p-6 cursor-pointer">
+          <summary class="flex justify-between items-center text-lg font-bold text-brand-navy hover:text-brand-blue transition-colors">
+            What is your shipping and refund policy?
+            <span class="text-2xl transition-transform group-open:rotate-180">+</span>
+          </summary>
+          <p class="text-brand-text mt-4 leading-relaxed">
+            We offer FREE shipping on orders over $60. All orders come with our 60-day "Feel Sharper" guarantee. If you're not satisfied, simply return it for a full refund—no questions asked.
+          </p>
+        </details>
+
+        <details class="group border border-gray-200 rounded-lg p-6 cursor-pointer">
+          <summary class="flex justify-between items-center text-lg font-bold text-brand-navy hover:text-brand-blue transition-colors">
+            What are real customer results?
+            <span class="text-2xl transition-transform group-open:rotate-180">+</span>
+          </summary>
+          <p class="text-brand-text mt-4 leading-relaxed">
+            Based on customer surveys: 95% reported improved recall, 93% felt more mentally alert, 98% experienced less brain fog, and 91% felt more confident. Individual results may vary.
+          </p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GUARANTEE SECTION ========== -->
+  <section id="guarantee" class="relative overflow-hidden py-20 lg:py-24" style="background: linear-gradient(135deg, #123F8C 0%, #1F61AD 50%, #268ED9 100%);">
+    <!-- Background elements -->
+    <div class="absolute inset-0 overflow-hidden pointer-events-none">
+      <div class="absolute top-0 right-0 w-[300px] h-[300px] rounded-full bg-white/5 blur-[40px]"></div>
+      <div class="absolute bottom-0 left-0 w-[350px] h-[350px] rounded-full bg-white/5 blur-[40px]"></div>
+    </div>
+
+    <div class="relative max-w-[1400px] mx-auto px-5 lg:px-9">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+
+        <!-- Left: Content -->
+        <div>
+          <!-- Badge -->
+          <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full mb-6">
+            <span class="text-white/90 text-sm font-medium">Our Promise</span>
+          </div>
+
+          <!-- Heading -->
+          <h2 class="text-4xl lg:text-5xl font-bold text-white mb-6 leading-tight">
+            Try Provasil 100% Risk-Free
+          </h2>
+
+          <!-- Subtext -->
+          <p class="text-white/80 text-lg leading-relaxed mb-8">
+            We're so confident you'll love Provasil that we're offering a full 60-day "Feel Sharper" guarantee. If Provasil doesn't help you think clearer and feel more confident, we'll refund every penny. No questions asked.
+          </p>
+
+          <!-- Guarantee Details -->
+          <div class="space-y-4 mb-10">
+            <div class="flex items-start gap-4">
+              <div class="flex-shrink-0">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="11" stroke="white" stroke-width="2"/>
+                  <path d="M8 12.5l2.5 2.5 5.5-5.5" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-white font-bold text-lg mb-1">Full Refund, No Questions</h3>
+                <p class="text-white/70 text-base">Return it within 60 days for your money back, even if the bottle is empty.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4">
+              <div class="flex-shrink-0">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="11" stroke="white" stroke-width="2"/>
+                  <path d="M8 12.5l2.5 2.5 5.5-5.5" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-white font-bold text-lg mb-1">US-Based Support</h3>
+                <p class="text-white/70 text-base">Our customer service team is here to help 7 days a week.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- CTA Button -->
+          <a href="#buy" class="inline-block bg-white text-brand-blue font-bold text-lg px-8 py-4 rounded-xl hover:bg-gray-100 transition-colors shadow-lg">
+            Start Your Risk-Free Trial →
+          </a>
+        </div>
+
+        <!-- Right: Product Image with Badge -->
+        <div class="text-center">
+          <div class="relative inline-block">
+            <div class="absolute -top-4 -right-4 bg-yellow-400 text-yellow-900 font-bold text-sm px-4 py-2 rounded-full shadow-lg">
+              Guaranteed!
+            </div>
+            <img src="https://www.provasil.com/cdn/shop/files/provasil_review_01.png" alt="Provasil Bottle" class="w-64 lg:w-80 drop-shadow-2xl" />
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FAQ SECTION ========== -->
+  <section id="faq" class="bg-white py-20 lg:py-24">
+    <div class="max-w-[1400px] mx-auto px-5 lg:px-9">
+      <!-- Section Header -->
+      <div class="text-center mb-16">
+        <!-- Badge -->
+        <div class="inline-flex items-center gap-2 bg-orange-100 px-3 py-1 rounded-full mb-4">
+          <span class="text-orange-700 text-sm font-medium">Got Questions?</span>
+        </div>
+
+        <h2 class="text-4xl lg:text-5xl font-bold text-brand-navy mb-4 leading-tight">
+          Frequently Asked Questions
+        </h2>
+
+        <p class="text-brand-text text-lg max-w-2xl mx-auto">
+          Everything you need to know about Provasil.
+        </p>
+      </div>
+
+      <!-- FAQ Items -->
+      <div class="max-w-3xl mx-auto space-y-4">
+
+        <!-- FAQ 1 -->
+        <details class="group accordion-item border border-gray-200 rounded-xl overflow-hidden">
+          <summary class="flex justify-between items-center w-full p-6 cursor-pointer hover:bg-gray-50 transition-colors">
+            <span class="text-lg font-bold text-brand-navy">Is Provasil safe for long-term use?</span>
+            <svg class="w-6 h-6 text-brand-text transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+            </svg>
+          </summary>
+          <div class="px-6 pb-6 text-brand-text leading-relaxed">
+            <p>Yes, Provasil is formulated for safe long-term use. All ingredients are clinically studied and have been used traditionally for centuries. There are no known dependency risks, and you can take it consistently as directed without concern.</p>
+          </div>
+        </details>
+
+        <!-- FAQ 2 -->
+        <details class="group accordion-item border border-gray-200 rounded-xl overflow-hidden">
+          <summary class="flex justify-between items-center w-full p-6 cursor-pointer hover:bg-gray-50 transition-colors">
+            <span class="text-lg font-bold text-brand-navy">Is this stimulant-free?</span>
+            <svg class="w-6 h-6 text-brand-text transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+            </svg>
+          </summary>
+          <div class="px-6 pb-6 text-brand-text leading-relaxed">
+            <p>Absolutely. Provasil contains zero stimulants like caffeine or amphetamines. It works through gentle, natural cognitive support without jitters, crashes, or the potential for dependency. It's suitable for people sensitive to stimulants.</p>
+          </div>
+        </details>
+
+        <!-- FAQ 3 -->
+        <details class="group accordion-item border border-gray-200 rounded-xl overflow-hidden">
+          <summary class="flex justify-between items-center w-full p-6 cursor-pointer hover:bg-gray-50 transition-colors">
+            <span class="text-lg font-bold text-brand-navy">Can it be taken with other supplements?</span>
+            <svg class="w-6 h-6 text-brand-text transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+            </svg>
+          </summary>
+          <div class="px-6 pb-6 text-brand-text leading-relaxed">
+            <p>Yes, Provasil can be safely taken alongside most supplements. However, if you're taking prescription medications or have specific health concerns, we recommend consulting with your healthcare provider before adding any new supplement to your routine.</p>
+          </div>
+        </details>
+
+        <!-- FAQ 4 -->
+        <details class="group accordion-item border border-gray-200 rounded-xl overflow-hidden">
+          <summary class="flex justify-between items-center w-full p-6 cursor-pointer hover:bg-gray-50 transition-colors">
+            <span class="text-lg font-bold text-brand-navy">How long before I might notice benefits?</span>
+            <svg class="w-6 h-6 text-brand-text transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+            </svg>
+          </summary>
+          <div class="px-6 pb-6 text-brand-text leading-relaxed">
+            <p>Many users notice reduced brain fog within the first 1-2 weeks. However, the full benefits—sharper memory and sustained mental clarity—typically become most noticeable after 3-4 weeks of consistent daily use, as the ingredients build up in your system.</p>
+          </div>
+        </details>
+
+        <!-- FAQ 5 -->
+        <details class="group accordion-item border border-gray-200 rounded-xl overflow-hidden">
+          <summary class="flex justify-between items-center w-full p-6 cursor-pointer hover:bg-gray-50 transition-colors">
+            <span class="text-lg font-bold text-brand-navy">Is this appropriate for older adults?</span>
+            <svg class="w-6 h-6 text-brand-text transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+            </svg>
+          </summary>
+          <div class="px-6 pb-6 text-brand-text leading-relaxed">
+            <p>Yes! Provasil is specifically designed for adults 40 and older experiencing age-related cognitive changes. Many of our customers are in their 60s, 70s, and beyond. It's gentle, well-tolerated, and supports the cognitive needs of aging adults.</p>
+          </div>
+        </details>
+
+        <!-- FAQ 6 -->
+        <details class="group accordion-item border border-gray-200 rounded-xl overflow-hidden">
+          <summary class="flex justify-between items-center w-full p-6 cursor-pointer hover:bg-gray-50 transition-colors">
+            <span class="text-lg font-bold text-brand-navy">What if it doesn't work for me?</span>
+            <svg class="w-6 h-6 text-brand-text transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+            </svg>
+          </summary>
+          <div class="px-6 pb-6 text-brand-text leading-relaxed">
+            <p>We offer a 60-day "Feel Sharper" guarantee. If you don't notice improvements or aren't satisfied for any reason, simply return the bottle (even if empty) for a full refund. No questions asked, no hassle. Your satisfaction is our priority.</p>
+          </div>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="bg-gray-900 text-white py-16">
+    <div class="max-w-[1400px] mx-auto px-5 lg:px-9">
+      <div class="grid md:grid-cols-4 gap-12 mb-12">
+
+        <!-- Brand Column -->
+        <div>
+          <div class="flex items-center gap-1 mb-4">
+            <span class="font-bold text-[20px] tracking-tight">PROVASIL</span>
+            <span class="text-[8px]">™</span>
+          </div>
+          <p class="text-gray-400 text-sm leading-relaxed mb-6">
+            Supporting mental clarity and cognitive confidence for over 100,000 satisfied customers.
+          </p>
+          <a href="#" class="text-brand-cta font-semibold text-sm hover:text-white transition-colors">Learn More →</a>
+        </div>
+
+        <!-- Links Column -->
+        <div>
+          <h3 class="font-bold mb-4">Product</h3>
+          <ul class="space-y-3">
+            <li><a href="#meet-provasil" class="text-gray-400 text-sm hover:text-white transition-colors">About Provasil</a></li>
+            <li><a href="#ingredients" class="text-gray-400 text-sm hover:text-white transition-colors">Ingredients</a></li>
+            <li><a href="#benefits" class="text-gray-400 text-sm hover:text-white transition-colors">Benefits</a></li>
+            <li><a href="#faq" class="text-gray-400 text-sm hover:text-white transition-colors">FAQ</a></li>
+          </ul>
+        </div>
+
+        <!-- Company Column -->
+        <div>
+          <h3 class="font-bold mb-4">Company</h3>
+          <ul class="space-y-3">
+            <li><a href="#" class="text-gray-400 text-sm hover:text-white transition-colors">Contact Us</a></li>
+            <li><a href="#" class="text-gray-400 text-sm hover:text-white transition-colors">Shipping Info</a></li>
+            <li><a href="#" class="text-gray-400 text-sm hover:text-white transition-colors">Returns</a></li>
+            <li><a href="#" class="text-gray-400 text-sm hover:text-white transition-colors">Bulk Orders</a></li>
+          </ul>
+        </div>
+
+        <!-- Support Column -->
+        <div>
+          <h3 class="font-bold mb-4">Support</h3>
+          <p class="text-gray-400 text-sm mb-4">
+            <strong>Email:</strong><br/>
+            <a href="mailto:support@provasil.com" class="hover:text-white transition-colors">support@provasil.com</a>
+          </p>
+          <div class="flex gap-4">
+            <a href="#" class="text-gray-400 hover:text-white transition-colors">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                <path d="M10 0C4.48 0 0 4.48 0 10s4.48 10 10 10 10-4.48 10-10S15.52 0 10 0zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/>
+              </svg>
+            </a>
+            <a href="#" class="text-gray-400 hover:text-white transition-colors">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                <path d="M10 0C4.48 0 0 4.48 0 10s4.48 10 10 10 10-4.48 10-10S15.52 0 10 0zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/>
+              </svg>
+            </a>
+            <a href="#" class="text-gray-400 hover:text-white transition-colors">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                <path d="M10 0C4.48 0 0 4.48 0 10s4.48 10 10 10 10-4.48 10-10S15.52 0 10 0zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Divider -->
+      <div class="border-t border-gray-700 py-8">
+        <div class="grid md:grid-cols-2 gap-8">
+
+          <!-- Bottom Left -->
+          <div>
+            <p class="text-gray-400 text-xs leading-relaxed">
+              &copy; 2026 Provasil™. All rights reserved. These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.
+            </p>
+          </div>
+
+          <!-- Bottom Right Links -->
+          <div class="flex flex-wrap justify-end gap-6 text-xs">
+            <a href="#" class="text-gray-400 hover:text-white transition-colors">Privacy Policy</a>
+            <a href="#" class="text-gray-400 hover:text-white transition-colors">Terms of Service</a>
+            <a href="#" class="text-gray-400 hover:text-white transition-colors">Accessibility</a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </footer>
+
   <!-- Mobile Menu (hidden by default) -->
   <div id="mobileMenu" class="fixed inset-0 bg-white z-[60] hidden flex-col p-6">
     <div class="flex justify-between items-center mb-8">
@@ -284,6 +1436,44 @@
         document.getElementById('mobileMenu').classList.remove('flex');
       });
     });
+
+    // Pricing logic
+    const prices = {
+      subscribe: { 1: 31.15, 3: 28.04, 6: 26.48 },
+      onetime: { 1: 36.65, 3: 32.99, 6: 31.15 }
+    };
+
+    document.querySelectorAll('.quantity-option').forEach(option => {
+      option.addEventListener('change', updatePrice);
+    });
+
+    document.querySelectorAll('.purchase-type-option').forEach(option => {
+      option.addEventListener('change', updatePrice);
+    });
+
+    function updatePrice() {
+      const quantity = document.querySelector('input[name="quantity"]:checked').value;
+      const purchaseType = document.querySelector('input[name="purchase-type"]:checked').value;
+      const price = prices[purchaseType][quantity];
+      const displayEl = document.getElementById('price-display');
+
+      displayEl.textContent = '$' + price.toFixed(2);
+
+      // Update subscribe text
+      const subscribeText = document.querySelector('input[name="purchase-type"]:checked').nextElementSibling.nextElementSibling;
+      if (purchaseType === 'subscribe') {
+        subscribeText.nextElementSibling.textContent = 'Subscribe & Save 15%';
+      } else {
+        subscribeText.nextElementSibling.textContent = 'One-time purchase';
+      }
+    }
+
+    function addToCart() {
+      const quantity = document.querySelector('input[name="quantity"]:checked').value;
+      const purchaseType = document.querySelector('input[name="purchase-type"]:checked').value;
+      const price = prices[purchaseType][quantity];
+      alert(`Added ${quantity} bottle(s) to cart - ${purchaseType === 'subscribe' ? 'Subscription' : 'One-time purchase'} at $${price.toFixed(2)} per bottle`);
+    }
   </script>
 
 </body>
