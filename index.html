@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Provasil – Get Back to Thinking Clearly</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            inter: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              blue: '#123F8C',
+              mid: '#1F61AD',
+              light: '#268ED9',
+              cta: '#13A4EC',
+              teal: '#34B2B2',
+              navy: '#1A3A6B',
+              text: '#4D5F80',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    * { font-family: 'Inter', sans-serif; }
+
+    /* Marquee animation for the sale banner */
+    @keyframes marquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .animate-marquee {
+      animation: marquee 20s linear infinite;
+    }
+
+    /* Subtle float animation for the bottle */
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+    }
+    .animate-float {
+      animation: float 4s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="bg-white antialiased">
+
+  <!-- ========== HEADER ========== -->
+  <header class="bg-white w-full sticky top-0 z-50 shadow-sm">
+    <div class="max-w-[1440px] mx-auto px-5 py-5">
+      <div class="flex items-center justify-between max-w-[1400px] mx-auto px-4">
+        <!-- Logo -->
+        <a href="#" class="flex items-center gap-1 no-underline">
+          <span class="text-brand-blue font-bold text-[28px] tracking-tight">PROVASIL</span>
+          <span class="text-brand-blue text-[10px] align-super">™</span>
+        </a>
+        <!-- Navigation -->
+        <nav class="hidden md:flex items-center gap-8">
+          <a href="#sound-familiar" class="text-brand-text text-sm font-medium hover:text-brand-blue transition-colors">Is This Right For Me?</a>
+          <a href="#benefits" class="text-brand-text text-sm font-medium hover:text-brand-blue transition-colors">Benefits</a>
+          <a href="#ingredients" class="text-brand-text text-sm font-medium hover:text-brand-blue transition-colors">Ingredients</a>
+          <a href="#what-to-expect" class="text-brand-text text-sm font-medium hover:text-brand-blue transition-colors">What to Expect</a>
+          <a href="#faq" class="text-brand-text text-sm font-medium hover:text-brand-blue transition-colors">FAQ</a>
+          <a href="#buy" class="bg-brand-cta text-white font-medium text-base px-8 h-12 rounded-xl shadow-sm flex items-center justify-center hover:bg-[#0f93d8] transition-colors">
+            Start Daily Support
+          </a>
+        </nav>
+        <!-- Mobile hamburger -->
+        <button class="md:hidden text-brand-blue" id="mobileMenuBtn">
+          <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Scrolling Sale Banner -->
+    <div class="bg-brand-teal overflow-hidden py-2.5">
+      <div class="flex animate-marquee whitespace-nowrap">
+        <div class="flex">
+          <span class="flex items-center gap-3 px-8">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 1.333l1.787 3.62 3.996.583-2.892 2.817.683 3.98L8 10.513l-3.574 1.82.683-3.98L2.217 5.536l3.996-.583L8 1.333z" fill="white"/></svg>
+            <span class="text-white font-bold text-sm tracking-wide">WINTER SALE – UP TO $120 OFF</span>
+          </span>
+          <span class="flex items-center gap-3 px-8">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 1.333l1.787 3.62 3.996.583-2.892 2.817.683 3.98L8 10.513l-3.574 1.82.683-3.98L2.217 5.536l3.996-.583L8 1.333z" fill="white"/></svg>
+            <span class="text-white font-bold text-sm tracking-wide">WINTER SALE – UP TO $120 OFF</span>
+          </span>
+          <span class="flex items-center gap-3 px-8">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 1.333l1.787 3.62 3.996.583-2.892 2.817.683 3.98L8 10.513l-3.574 1.82.683-3.98L2.217 5.536l3.996-.583L8 1.333z" fill="white"/></svg>
+            <span class="text-white font-bold text-sm tracking-wide">WINTER SALE – UP TO $120 OFF</span>
+          </span>
+          <span class="flex items-center gap-3 px-8">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 1.333l1.787 3.62 3.996.583-2.892 2.817.683 3.98L8 10.513l-3.574 1.82.683-3.98L2.217 5.536l3.996-.583L8 1.333z" fill="white"/></svg>
+            <span class="text-white font-bold text-sm tracking-wide">WINTER SALE – UP TO $120 OFF</span>
+          </span>
+          <span class="flex items-center gap-3 px-8">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 1.333l1.787 3.62 3.996.583-2.892 2.817.683 3.98L8 10.513l-3.574 1.82.683-3.98L2.217 5.536l3.996-.583L8 1.333z" fill="white"/></svg>
+            <span class="text-white font-bold text-sm tracking-wide">WINTER SALE – UP TO $120 OFF</span>
+          </span>
+        </div>
+        <!-- Duplicate for seamless loop -->
+        <div class="flex">
+          <span class="flex items-center gap-3 px-8">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 1.333l1.787 3.62 3.996.583-2.892 2.817.683 3.98L8 10.513l-3.574 1.82.683-3.98L2.217 5.536l3.996-.583L8 1.333z" fill="white"/></svg>
+            <span class="text-white font-bold text-sm tracking-wide">WINTER SALE – UP TO $120 OFF</span>
+          </span>
+          <span class="flex items-center gap-3 px-8">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 1.333l1.787 3.62 3.996.583-2.892 2.817.683 3.98L8 10.513l-3.574 1.82.683-3.98L2.217 5.536l3.996-.583L8 1.333z" fill="white"/></svg>
+            <span class="text-white font-bold text-sm tracking-wide">WINTER SALE – UP TO $120 OFF</span>
+          </span>
+          <span class="flex items-center gap-3 px-8">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 1.333l1.787 3.62 3.996.583-2.892 2.817.683 3.98L8 10.513l-3.574 1.82.683-3.98L2.217 5.536l3.996-.583L8 1.333z" fill="white"/></svg>
+            <span class="text-white font-bold text-sm tracking-wide">WINTER SALE – UP TO $120 OFF</span>
+          </span>
+          <span class="flex items-center gap-3 px-8">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 1.333l1.787 3.62 3.996.583-2.892 2.817.683 3.98L8 10.513l-3.574 1.82.683-3.98L2.217 5.536l3.996-.583L8 1.333z" fill="white"/></svg>
+            <span class="text-white font-bold text-sm tracking-wide">WINTER SALE – UP TO $120 OFF</span>
+          </span>
+          <span class="flex items-center gap-3 px-8">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 1.333l1.787 3.62 3.996.583-2.892 2.817.683 3.98L8 10.513l-3.574 1.82.683-3.98L2.217 5.536l3.996-.583L8 1.333z" fill="white"/></svg>
+            <span class="text-white font-bold text-sm tracking-wide">WINTER SALE – UP TO $120 OFF</span>
+          </span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="relative overflow-hidden" style="background: linear-gradient(135deg, #123F8C 0%, #1F61AD 50%, #268ED9 100%);">
+    <!-- Background blur effects -->
+    <div class="absolute inset-0 overflow-hidden pointer-events-none">
+      <div class="absolute top-[195px] right-[432px] w-[350px] h-[140px] rounded-full bg-white/5 blur-[32px]"></div>
+      <div class="absolute top-[440px] right-[72px] w-[350px] h-[130px] rounded-full bg-sky-200/10 blur-[35px]"></div>
+      <div class="absolute bottom-[195px] right-[216px] w-[400px] h-[160px] rounded-full bg-white/5 blur-[37px]"></div>
+      <div class="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[rgba(18,63,140,0.2)]"></div>
+    </div>
+
+    <!-- Content -->
+    <div class="relative max-w-[1400px] mx-auto px-9 pt-40 pb-32">
+      <div class="flex gap-12 items-start justify-center flex-col lg:flex-row">
+
+        <!-- Left Column: Text Content -->
+        <div class="flex-1 max-w-[770px]">
+          <!-- Badge -->
+          <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full mb-6">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <circle cx="8" cy="8" r="7" stroke="rgba(255,255,255,0.7)" stroke-width="1.5"/>
+              <path d="M5.5 8l1.8 1.8 3.2-3.6" stroke="rgba(255,255,255,0.9)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="text-white/90 text-sm font-medium">Doctor Formulated • Clinically Studied Ingredients</span>
+          </div>
+
+          <!-- Headline -->
+          <h1 class="text-white text-[56px] lg:text-[72px] font-bold leading-[1.1] mb-6">
+            Get Back to Thinking Clearly
+          </h1>
+
+          <!-- Subheadline -->
+          <p class="text-white/80 text-xl lg:text-2xl leading-relaxed max-w-[576px] mb-10">
+            94% of users report improved focus and mental clarity within 30 days. Science-backed. Doctor-recommended.
+          </p>
+
+          <!-- Benefit List -->
+          <ul class="space-y-3 mb-10">
+            <li class="flex items-center gap-3 text-white/90 text-lg lg:text-[22px]">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" class="shrink-0">
+                <circle cx="10" cy="10" r="10" fill="rgba(255,255,255,0.2)"/>
+                <path d="M6 10.5l2.5 2.5 5.5-5.5" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              Remember names, dates &amp; conversations
+            </li>
+            <li class="flex items-center gap-3 text-white/90 text-lg lg:text-[22px]">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" class="shrink-0">
+                <circle cx="10" cy="10" r="10" fill="rgba(255,255,255,0.2)"/>
+                <path d="M6 10.5l2.5 2.5 5.5-5.5" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              Stay focused without brain fog
+            </li>
+            <li class="flex items-center gap-3 text-white/90 text-lg lg:text-[22px]">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" class="shrink-0">
+                <circle cx="10" cy="10" r="10" fill="rgba(255,255,255,0.2)"/>
+                <path d="M6 10.5l2.5 2.5 5.5-5.5" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              Feel confident &amp; mentally sharp again
+            </li>
+          </ul>
+
+          <!-- CTA Buttons -->
+          <div class="flex flex-wrap gap-4 mb-10">
+            <a href="#buy" class="bg-brand-cta text-white font-bold text-lg lg:text-[22px] px-8 h-14 rounded-xl shadow-sm flex items-center justify-center hover:bg-[#0f93d8] transition-colors">
+              Try Risk-Free for 60 Days
+            </a>
+            <a href="#how-it-works" class="border-2 border-white text-white font-medium text-lg lg:text-[22px] px-8 h-14 rounded-xl flex items-center justify-center hover:bg-white/10 transition-colors">
+              See How It Works
+            </a>
+          </div>
+
+          <!-- Reviews Badge -->
+          <div class="inline-flex items-center gap-3 bg-white/10 backdrop-blur-sm px-5 py-3 rounded-full">
+            <div class="flex">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 2l2.5 5 5.5.8-4 3.9.9 5.5L10 14.5l-4.9 2.7.9-5.5-4-3.9 5.5-.8L10 2z" fill="#FBBF24" stroke="#FBBF24" stroke-width="0.5"/></svg>
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 2l2.5 5 5.5.8-4 3.9.9 5.5L10 14.5l-4.9 2.7.9-5.5-4-3.9 5.5-.8L10 2z" fill="#FBBF24" stroke="#FBBF24" stroke-width="0.5"/></svg>
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 2l2.5 5 5.5.8-4 3.9.9 5.5L10 14.5l-4.9 2.7.9-5.5-4-3.9 5.5-.8L10 2z" fill="#FBBF24" stroke="#FBBF24" stroke-width="0.5"/></svg>
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 2l2.5 5 5.5.8-4 3.9.9 5.5L10 14.5l-4.9 2.7.9-5.5-4-3.9 5.5-.8L10 2z" fill="#FBBF24" stroke="#FBBF24" stroke-width="0.5"/></svg>
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 2l2.5 5 5.5.8-4 3.9.9 5.5L10 14.5l-4.9 2.7.9-5.5-4-3.9 5.5-.8L10 2z" fill="#FBBF24" stroke="#FBBF24" stroke-width="0.5"/></svg>
+            </div>
+            <div class="flex items-center gap-1.5">
+              <span class="text-white font-bold text-sm">44,500</span>
+              <span class="text-white/80 text-sm">certified reviews</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" class="ml-1">
+                <circle cx="8" cy="8" r="7" stroke="rgba(255,255,255,0.6)" stroke-width="1.2"/>
+                <path d="M5.5 8l1.8 1.8 3.2-3.6" stroke="rgba(255,255,255,0.8)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Product Bottle -->
+        <div class="flex-shrink-0 w-full lg:w-[550px] flex items-start justify-center pt-0 lg:pt-12">
+          <div class="relative">
+            <!-- Glow behind bottle -->
+            <div class="absolute inset-6 bg-white/40 rounded-full blur-[32px]"></div>
+            <!-- Bottle Image -->
+            <img
+              src="https://www.provasil.com/cdn/shop/files/provasil_review_01.png"
+              alt="Provasil Supplement Bottle – 60 Tablets"
+              class="relative w-[280px] lg:w-[380px] drop-shadow-2xl animate-float"
+              id="bottleImg"
+            />
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Wave SVG at bottom -->
+    <div class="absolute bottom-0 left-0 right-0">
+      <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full">
+        <path d="M0 120V60C240 20 480 0 720 20C960 40 1200 80 1440 60V120H0Z" fill="white"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Mobile Menu (hidden by default) -->
+  <div id="mobileMenu" class="fixed inset-0 bg-white z-[60] hidden flex-col p-6">
+    <div class="flex justify-between items-center mb-8">
+      <span class="text-brand-blue font-bold text-[28px] tracking-tight">PROVASIL<sup class="text-[10px]">™</sup></span>
+      <button id="mobileMenuClose" class="text-brand-blue">
+        <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <nav class="flex flex-col gap-6">
+      <a href="#sound-familiar" class="text-brand-text text-lg font-medium">Is This Right For Me?</a>
+      <a href="#benefits" class="text-brand-text text-lg font-medium">Benefits</a>
+      <a href="#ingredients" class="text-brand-text text-lg font-medium">Ingredients</a>
+      <a href="#what-to-expect" class="text-brand-text text-lg font-medium">What to Expect</a>
+      <a href="#faq" class="text-brand-text text-lg font-medium">FAQ</a>
+      <a href="#buy" class="bg-brand-cta text-white font-medium text-lg px-8 py-3 rounded-xl text-center mt-4">Start Daily Support</a>
+    </nav>
+  </div>
+
+  <script>
+    // Mobile menu toggle
+    document.getElementById('mobileMenuBtn')?.addEventListener('click', () => {
+      document.getElementById('mobileMenu').classList.remove('hidden');
+      document.getElementById('mobileMenu').classList.add('flex');
+    });
+    document.getElementById('mobileMenuClose')?.addEventListener('click', () => {
+      document.getElementById('mobileMenu').classList.add('hidden');
+      document.getElementById('mobileMenu').classList.remove('flex');
+    });
+    // Close mobile menu on link click
+    document.querySelectorAll('#mobileMenu a').forEach(link => {
+      link.addEventListener('click', () => {
+        document.getElementById('mobileMenu').classList.add('hidden');
+        document.getElementById('mobileMenu').classList.remove('flex');
+      });
+    });
+  </script>
+
+</body>
+</html>
